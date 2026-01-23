@@ -13,7 +13,7 @@ const bot = {
 
 /* INFORMAZIONI RISTORANTE */
 const ristorante = {
-  nome: "Ristorante Le Cinque Terre",
+  nome: "Ristorante Le Cinque favolose Terre",
   indirizzo: "Via Roma 12, Napoli",
   telefono: "0811234567",
   menu: "Piatti di Pizza\nPasta\nCarne\nPesce\n\nPer lista vini digita 4",
@@ -88,3 +88,4 @@ input.addEventListener("keydown", function(e) {
     chat.scrollTop = chat.scrollHeight;
   }
 });
+
