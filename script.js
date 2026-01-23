@@ -8,7 +8,7 @@ if (!servizioAttivo) {
 
 /* PERSONALIZZAZIONE BOT */
 const bot = {
-  nome: "l'assistente digitale del Ristorante Le Cinque Terre"
+  nome: "l'assistente digitale del Ristorante Le Cinque favolose Terre"
 };
 
 /* INFORMAZIONI RISTORANTE */
@@ -88,4 +88,5 @@ input.addEventListener("keydown", function(e) {
     chat.scrollTop = chat.scrollHeight;
   }
 });
+
 
